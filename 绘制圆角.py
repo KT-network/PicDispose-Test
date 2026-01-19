@@ -26,6 +26,7 @@ def add_rounded_corners(input_path, output_path, radius=50):
         # 注意：绘制时要确保圆角矩形完全覆盖图片区域
         draw.rounded_rectangle((0, 0, width, height), radius=radius, fill=255)
 
+
         # 将原图与蒙版结合，实现圆角效果
         # paste 方法的第三个参数 mask 会根据蒙版的灰度值决定像素的透明度
         # 白色区域（255）保持原图，黑色区域（0）变为透明
